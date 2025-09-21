@@ -1,0 +1,109 @@
+.main__footer {
+  display: flex;
+  margin: 87px auto auto auto;
+  width: 75em;
+  gap: 24px;
+}
+
+.fylo__location {
+  margin-top: 30px;
+  display: flex;
+  gap: 27px;
+}
+
+.location__image {
+  width: .8em;
+  height: 1.1em;
+  margin-top: 6px;
+}
+
+.footer__phone {
+  display: flex;
+  flex-direction: column;
+  margin-left: 80px;
+  margin-top: 87px;
+  gap: 22px;
+}
+
+.phone__number {
+  display: flex;
+}
+
+.phone__email {
+  @extend .phone__number;
+}
+
+.footer__about {
+  margin-left: -20px;
+}
+
+.footer__about {
+  display: flex;
+  flex-direction: column;
+  margin-top: 84px;
+  margin-left: 19px;
+  gap: 14px;
+}
+
+
+.footer__contact {
+  margin-left: 57px;
+  display: flex;
+  flex-direction: column;
+  margin-top: 84px;
+  gap: 14px;
+}
+
+.footer__network {
+  margin-left: 54px;
+  margin-top: 84px;
+  display: flex;
+  gap: 10px;
+}
+
+.network__image {
+  width: 1.9em;
+  height: 1.9em;
+  border: 1px solid white;
+  padding: 7px;
+  border-radius: 50%;
+}
+
+@media screen and (min-width: 91em) {
+  .main__footer {
+    width: 90em;
+    gap: 70px;
+  }
+}
+
+@media screen and (max-width: 67em) {
+  .main__footer {
+    margin-left: 0;
+    width: 100%;
+    align-items: flex-start;
+    gap: 1px;
+    flex-direction: column;
+    margin-top: 45px;
+  }
+
+  .fylo__location {
+    width: 19em;
+    margin-left: 20px;
+    gap: 1px;
+  }
+
+  .footer__phone {
+    margin-left: 20px;
+    margin-top: 10px;
+  }
+
+  .footer__about {
+    margin-left: 20px;
+    margin-top: 70px;
+  }
+
+  .footer__contact {
+    margin-top: 40px;
+    margin-left: 20px;
+  }
+}

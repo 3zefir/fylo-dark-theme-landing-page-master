@@ -1,0 +1,65 @@
+$navy850: hsl(217, 28%, 15%);
+
+.main__form {
+  margin: 200px auto auto auto;
+  width: 54em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: $navy850;
+  height: 17em;
+  border-radius: 10px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+.form__header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 44px;
+}
+
+.form__footer {
+  margin-top: 38px;
+}
+
+.footer__input--form {
+  width: 36.2em;
+  margin-left: -2px;
+  height: 3.8em;
+  padding-left: 38px;
+  border-radius: 25px;
+
+  &::placeholder {
+    color: lightgray;
+    font-family: 'Open Sans';
+    font-size: .7rem;
+  }
+}
+
+@media screen and (max-width: 67em) {
+  .form__footer {
+    flex-direction: column;
+    display: flex;
+  }
+
+  .main__form {
+    width: 22em;
+    height: 22em;
+    margin-top: 25px;
+  }
+
+  .form__header {
+    margin-top: 30px;
+  }
+
+  .footer__input--form {
+    width: 21em;
+  }
+
+  .form__footer {
+    margin-top: 20px;
+    margin-left: 20px;
+    gap: 20px;
+  }
+}

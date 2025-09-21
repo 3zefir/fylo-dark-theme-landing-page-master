@@ -1,0 +1,39 @@
+.main__productive {
+  display: flex;
+  width: 77em;
+  gap: 60px;
+  margin: 138px auto auto auto;
+}
+
+.productive__content {
+  margin-top: 115px;
+}
+
+.productive--arrow {
+  margin-left: 5px;
+}
+
+@media screen and (max-width: 67em) {
+  .main__productive {
+    flex-direction: column;
+    margin-top: 70px;
+    width: 100%;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .productive__content {
+    margin: 0 auto auto auto;
+    width: 25em;
+  }
+
+  .content__paragraphs {
+    margin-left: -20px;
+  }
+
+  .header__image--productive {
+    width: 17em;
+    margin-left: 0;
+  }
+}
+

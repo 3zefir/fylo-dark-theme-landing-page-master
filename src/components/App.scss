@@ -1,0 +1,36 @@
+$green: green;
+$navy850: hsl(217, 28%, 15%); //(intro and email sign up background)
+$navy900: hsl(218, 28%, 13%); //(main background)
+$navy950: hsl(216, 53%, 9%); //(footer background)
+$navy800: hsl(219, 30%, 18%); //(testimonials background)
+$teal200: hsl(176, 68%, 64%); //(inside call-to-action gradient)
+$cyan500: hsl(198, 60%, 50%); //(inside call-to-action gradient)
+$red500: hsl(0, 100%, 63%); //(error)
+$white: hsl(0, 0%, 100%);
+
+*, *:before, *:after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: linear-gradient($navy850 8%, $navy900 42%, $navy900 84.1%, $navy950 7%);
+  background-repeat: no-repeat;
+  height: 226.2em
+}
+
+.main {
+  background-image:  url('../assets/images/bg-curvy-desktop.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position-y: 34.4%;
+}
+
+@media screen and (max-width: 67em) {
+  body {
+    background-image: linear-gradient($navy850 8%, $navy900 42%, $navy900 77%, $navy950 7%);
+    background-repeat: no-repeat;
+    height: 270em;
+  }
+}

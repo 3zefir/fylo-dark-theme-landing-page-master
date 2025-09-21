@@ -1,0 +1,31 @@
+.main__types {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  width: 66.2em;
+  margin: 171px auto auto auto;
+  gap: 96px 0;
+}
+
+.types__security {
+  margin-left: -30px;
+  margin-top: -3px;
+}
+
+.types__collaboration {
+  margin-left: 16px;
+}
+
+.types__file {
+  margin-left: -9px;
+  margin-top: 4px;
+}
+
+@media screen and (max-width: 67em) {
+  .main__types {
+    grid-template-columns: 1fr;
+    margin-top: 100px;
+    width: 100%;
+  }
+}
+
+/*# sourceMappingURL=Types.css.map */

@@ -1,0 +1,50 @@
+$navy800: hsl(219, 30%, 18%);
+
+.main__quotes {
+  display: grid;
+  width: 75em;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: space-evenly;
+  margin: 100px auto auto auto;
+  background-image: url('../images/bg-quotes.png');
+  background-repeat: no-repeat;
+  background-position: 12px 37px;
+  gap: 20px;
+}
+
+.quotes__magnitude {
+  margin-top: 75px;
+  background-color: $navy800;
+  width: 22.4em;
+  height: 12.4em;
+  border-radius: 5px;
+  box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+
+
+.magnitude__header {
+  margin: 40px auto auto auto;
+}
+
+.magnitude__footer {
+  margin-top: 21px;
+  margin-left: 24px;
+}
+
+.footer__image--magnitude {
+  width: 1.5em;
+  float: left;
+  margin-top: 2px;
+  border-radius: 50%;
+}
+
+
+@media screen and (max-width: 67em) {
+  .main__quotes {
+    grid-template-columns: repeat(1, 1fr);
+    width: 22em;
+    gap: 1px;
+    margin-top: 20px;
+  }
+}
